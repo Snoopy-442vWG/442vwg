@@ -2,7 +2,8 @@ name: Website
 on:
   push: { branches: [main] }
   schedule:
-    - cron: '7,37 * * * *'
+    # Every 8 hours: 00:07, 08:07 and 16:07 UTC (7:07 PM, 3:07 AM and 11:07 AM Eastern in winter).
+    - cron: '7 */8 * * *'
   workflow_dispatch:
 permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: website, cancel-in-progress: false }

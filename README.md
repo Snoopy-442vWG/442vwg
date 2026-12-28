@@ -1,6 +1,6 @@
 # 442d Virtual Wing website
 
-`site/` is the website. `discord/` reads the wing's Discord server. `.github/workflows/website.yml` runs that about every 30 minutes and puts the site online.
+`site/` is the website. `discord/` reads the wing's Discord server. `.github/workflows/website.yml` runs that every 8 hours, and whenever a change is pushed, and puts the site online.
 
 ## Setup status (28 December 2026)
 
@@ -11,7 +11,7 @@ Website address: https://442virtualwing.com (the old https://snoopy-442vwg.githu
 - [x] Public repository `Snoopy-442vWG/442vwg`, with Pages set to **GitHub Actions**.
 - [x] Discord bot created and invited with View Channels and Read Message History only. Server Members and Message Content intents on.
 - [x] Bot can read #ato and #calendar. Secrets `DISCORD_BOT_TOKEN` and `DISCORD_GUILD_ID` added.
-- [x] Role names fixed. The site is live with real missions and roster, updating every 30 minutes.
+- [x] Role names fixed. The site is live with real missions and roster, updating every 8 hours.
 - [x] Domain `442virtualwing.com` bought at Namecheap, five DNS records added (see "Own web address" below) and set as the custom domain in Settings, Pages.
 
 **Next steps**
@@ -70,7 +70,7 @@ Nobody has to post differently. The site reads two channels:
   - `calendarHide`: posts with exactly these titles are skipped: `442 vWG Thursday Flight Night` and `442 vWG Sunday Flight Night`, because #ato already covers flight nights.
   - `calendarRename`: any title containing "interview" shows as "Recruiting interview", so applicants are not named in public.
 
-Each post is tracked by its Discord message ID and read again on every run, so edits show up within about 30 minutes. The scheduled time decides whether an event is upcoming or past.
+Each post is tracked by its Discord message ID and read again on every run, so edits show up within about 8 hours, or right away after a manual run (Actions, Website, Run workflow). The scheduled time decides whether an event is upcoming or past.
 
 The calendar button shows upcoming **and past** events. Past events stay, even if the Discord post is later deleted. An event is removed when:
 
@@ -134,7 +134,7 @@ The site keeps its last good version, and the reason is in the **Actions** log.
 - **Fetching artifact metadata failed** or **Found 0 artifacts**: a GitHub timing hiccup. The workflow waits a minute and retries once by itself. If both tries fail, start a fresh run (Actions, Website, Run workflow) rather than Re-run jobs, which gives **Multiple artifacts named github-pages**.
 - **DNS check unsuccessful** in Settings, Pages: check the five Namecheap records above, wait 30 to 60 minutes and choose Check again.
 
-Each failed run emails you, and the schedule retries every 30 minutes.
+Each failed run emails you, and the schedule tries again 8 hours later.
 
 ## Roster and calendar settings
 
