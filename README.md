@@ -4,24 +4,39 @@
 
 ## Setup status (28 December 2026)
 
-Website address: https://snoopy-442vwg.github.io/442vwg/
+Website address: https://442virtualwing.com (the old https://snoopy-442vwg.github.io/442vwg/ forwards to it once the domain is active).
 
 **Done**
 
-- [x] Public repository `Snoopy-442vWG/442vwg` created, with `main` as its main branch.
-- [x] Settings, Pages: Source set to **GitHub Actions**.
-- [x] All website files uploaded, including `.github/workflows/website.yml`.
-- [x] Role names in `discord/config.json` checked against Discord screenshots. All match except `151st Command` and `2nd Command`, which have not been seen in a screenshot yet.
-
-Until the secrets below are added, the site runs on its sample missions and roster, marked "Sample data".
+- [x] Public repository `Snoopy-442vWG/442vwg`, with Pages set to **GitHub Actions**.
+- [x] Discord bot created and invited with View Channels and Read Message History only. Server Members and Message Content intents on.
+- [x] Bot can read #ato and #calendar. Secrets `DISCORD_BOT_TOKEN` and `DISCORD_GUILD_ID` added.
+- [x] Role names fixed. The site is live with real missions and roster, updating every 30 minutes.
+- [x] Domain `442virtualwing.com` bought at Namecheap, five DNS records added (see "Own web address" below) and set as the custom domain in Settings, Pages.
 
 **Next steps**
 
-1. Create the Discord bot (section 1 below).
-2. In **Settings, Secrets and variables, Actions**, add `DISCORD_BOT_TOKEN` and `DISCORD_GUILD_ID` (section 2, step 3). Put the token only there.
-3. In Discord, check that the roles `151st Command` and `2nd Command` are spelled exactly that way. A misspelled role stops the sync, but the site stays up.
-4. In **Actions**, open **Website** and choose **Run workflow** (section 2, step 5). When the run is green, the "Sample data" notes disappear and the site shows live missions and the roster.
-5. Check the site for anything private, including past months in the calendar, before announcing it.
+1. In Settings, Pages, choose **Check again** until the DNS check is green, then tick **Enforce HTTPS** once it allows it.
+2. Confirm the contact email Namecheap sent, or the domain can be suspended.
+3. Check the site for anything private, including past months in the calendar, then announce it.
+
+## Own web address
+
+The domain is registered at Namecheap (Advanced DNS, Host Records). These five must be the only host records, with Nameservers left on Namecheap BasicDNS:
+
+| Type | Host | Value |
+| --- | --- | --- |
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `snoopy-442vwg.github.io` |
+
+The custom domain itself is set in Settings, Pages, not in a file, because the site is deployed by the workflow.
+
+## Banner picture
+
+The banner is `site/img/hero.webp` (about 1800 by 1120 pixels), with the HUD drawn over it by the page. Replace it with a WebP file of the same name, with open sky or terrain in the middle where the HUD frame sits.
 
 ## 1. Create the Discord bot
 
@@ -42,7 +57,7 @@ Until the secrets below are added, the site runs on its sample missions and rost
 
 Until the secrets are added, the site runs with its sample data.
 
-## 3. What appears under Upcoming missions/events
+## 3. What appears under Upcoming sorties/events
 
 Nobody has to post differently. The site reads two channels:
 
@@ -106,6 +121,16 @@ The site keeps its last good version, and the reason is in the **Actions** log.
 - **401**: the token is wrong or was reset.
 - **403**: Server Members Intent is off, the bot is not in the server, or it cannot read a channel.
 - **Posts arrived empty**: Message Content Intent is off.
-- **Can see 0 channels**: the bot lacks permission for that channel.
-- **Found 0 roles**: a role name in `discord/config.json` does not match Discord.
+- **Can see 0 channels**: the bot lacks View Channel or Read Message History on that channel.
+- **Role names don't match**: the error lists every role name in `discord/config.json` that does not match Discord exactly.
+- **Fetching artifact metadata failed** or **Multiple artifacts named github-pages**: a GitHub hiccup. Start a fresh run (Actions, Website, Run workflow) rather than Re-run jobs.
+- **DNS check unsuccessful** in Settings, Pages: check the five Namecheap records above, wait 30 to 60 minutes and choose Check again.
+
+Each failed run emails you, and the schedule retries every 30 minutes.
+
+## Roster and calendar settings
+
+- The roster shows the server nickname up to the first dot (`Snoopy.76vFS` shows as Snoopy). Members without a server nickname are left off.
+- Members whose nickname contains RETIRED are left off (`skipNicknamesWith`).
+- Calendar posts whose exact title is in `calendarHide` are hidden. Apollo's "REMINDER: Event starting" posts are always skipped (`calendarSkipStarting`).
 
