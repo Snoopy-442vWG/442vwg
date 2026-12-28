@@ -296,9 +296,6 @@
   "calendarSkipStarting": [
     "REMINDER:"
   ],
-  "callsignFix": {
-    "Mattie8251": "Matty"
-  },
   "skipNicknamesWith": [
     "RETIRED"
   ]
