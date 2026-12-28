@@ -36,7 +36,7 @@ The custom domain itself is set in Settings, Pages, not in a file, because the s
 
 ## Banner picture
 
-The banner is `site/img/hero.webp` (about 1800 by 1120 pixels), with the HUD drawn over it by the page. Replace it with a WebP file of the same name, with open sky or terrain in the middle where the HUD frame sits.
+The banner is `site/img/hero.webp`, about 1800 by 1120 pixels, shown as it is. Replace it with a WebP file of the same name. Keep the main subject near the middle: phones show only the middle third of the width, and the bottom of the picture fades into the title.
 
 ## 1. Create the Discord bot
 
