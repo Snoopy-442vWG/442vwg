@@ -574,6 +574,14 @@
    "kind": "combat"
   },
   {
+   "id": "1587206777529966784",
+   "start": "2026-12-31T01:00:00.000Z",
+   "name": "Test Competition Control Tool",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
    "id": "1587199295872827497",
    "start": "2027-01-03T01:00:00.000Z",
    "name": "442-00227-2000",
