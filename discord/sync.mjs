@@ -33,7 +33,7 @@ function startOf(embed) {
   return stamp(f?.value) || stamp(embed.description);
 }
 
-// Uses each flight's aircraft and task only. Pilot names, RSVPs, notes, server and links are never copied.
+// Uses each flight's aircraft and task only. Pilot names, RSVPs, seat notes, server and links are never copied.
 // A flight with no task shows its aircraft alone; tasks containing "test" are left off.
 function readAto(embed) {
   const units = new Set(), tasks = new Set();
@@ -47,6 +47,19 @@ function readAto(embed) {
     else if (!/test/i.test(task[0])) tasks.add(`${known.name}: ${words(task[0])}`);
   }
   return { units: [...units], tasks: [...tasks] };
+}
+
+// The text a planner writes under the ATO title, down to "Open in DKS". Links, mentions, emoji and
+// timestamps are removed, and any line that mentions a password is dropped.
+function brief(embed) {
+  let t = String(embed.description ?? '');
+  const cut = t.search(/\[?\s*open in dks/i);
+  if (cut > -1) t = t.slice(0, cut);
+  t = t.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/<(?:@[!&]?|#)\d+>/g, '').replace(/<a?:\w+:\d+>/g, '').replace(/<t:\d+(?::\w)?>/g, '')
+    .replace(/https?:\/\/\S+/g, '').replace(/^\s*>+\s?/gm, '').replace(/^\s*#+\s*/gm, '');
+  t = t.split('\n').map(l => plain(l).replace(/\s+/g, ' ').trim()).filter(l => l && !/pass\s*(word|code)|\bpw\b/i.test(l)).join('\n');
+  return t.length > 600 ? t.slice(0, 597).trimEnd() + '…' : t;
 }
 
 // Seats filled on a DKS post ("2/10 filled · 2 attending"), or null if there is no Seats field.
@@ -120,10 +133,12 @@ const ato = (await posts(channels, cfg.atoChannel)).flatMap(e => {
   if (archived && seatsFilled(e) === 0) return [];                    // archived with no one signed up: never flew
   const read = readAto(e);
   // [Training] in the title = training. DKS does not always add [Operation], so anything else is combat.
-  // An archived post keeps the type it had while it was live, because DKS rewrites archived titles.
-  const kind = tags.has('training') ? 'training' : archived && before?.kind ? before.kind : 'combat';
+  // Archived and past posts keep the type already saved: DKS rewrites archived titles, and posts made
+  // before DKS added the labels have none.
+  const kind = tags.has('training') ? 'training' : before?.kind && (archived || start < now) ? before.kind : 'combat';
+  const text = (archived && before?.brief) || brief(e) || before?.brief || '';
   return [{
-    id: e.id, start: start.toISOString(), name: title,
+    id: e.id, start: start.toISOString(), name: title, ...(text ? { brief: text } : {}),
     units: read.units.length ? read.units : before?.units || [],
     tasks: read.tasks.length ? read.tasks : before?.tasks || [], kind,
   }];
