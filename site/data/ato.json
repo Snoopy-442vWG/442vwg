@@ -1,93 +1,673 @@
 {
- "sample": true,
+ "sample": false,
  "missions": [
   {
-   "start": "2026-12-12T19:00:00-05:00",
-   "name": "Deep attack",
-   "units": [
-    "76th vFS",
-    "151st vARB"
-   ],
-   "tasks": [
-    "A-10C II: SEAD",
-    "AH-64D: Attack"
-   ],
-   "kind": "combat"
-  },
-  {
-   "start": "2026-12-19T19:00:00-05:00",
-   "name": "Close air support",
-   "units": [
-    "76th vFS"
-   ],
-   "tasks": [
-    "A-10C II: CAS"
-   ],
-   "kind": "training"
-  },
-  {
-   "start": "2026-12-22T20:00:00-05:00",
-   "name": "Classroom: Targeting pod employment",
+   "id": "1555303585187631205",
+   "start": "2026-10-03T00:00:00.000Z",
+   "name": "442 vWG Members Meeting",
    "units": [],
    "tasks": [],
    "kind": "event"
   },
   {
-   "start": "2026-12-29T20:00:00-05:00",
-   "name": "Joint operation",
+   "id": "1555719982216650930",
+   "start": "2026-10-03T23:00:00.000Z",
+   "name": "442-27626-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: IQT SA1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1553768401929904178",
+   "start": "2026-10-04T23:00:00.000Z",
+   "name": "442-27726-1900",
+   "units": [
+    "757th vAS",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30",
+    "A-10C II: B-course",
+    "A-10C II"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1555303587909996756",
+   "start": "2026-10-04T23:00:00.000Z",
+   "name": "Weekly Sunday Flight Night",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1557118125864910869",
+   "start": "2026-10-07T00:00:00.000Z",
+   "name": "Stash Student O/Germany LAO",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1556326621349154968",
+   "start": "2026-10-08T23:00:00.000Z",
+   "name": "442-28126-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: Training",
+    "A-10C II: NSAT"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1557809821187837974",
+   "start": "2026-10-11T23:00:00.000Z",
+   "name": "442-28426-1900",
    "units": [
     "76th vFS",
     "757th vAS"
    ],
    "tasks": [
-    "A-10C II: CAS",
-    "C-130J-30: Airdrop"
-   ],
-   "kind": "combat"
-  },
-  {
-   "start": "2027-01-03T19:00:00-05:00",
-   "name": "Range night",
-   "units": [
-    "76th vFS"
-   ],
-   "tasks": [
-    "A-10C II: Surface attack"
+    "A-10C II: IQ/SA-3",
+    "C-130J-30: IQ2",
+    "A-10C II: IQ/SA-1"
    ],
    "kind": "training"
   },
   {
-   "start": "2027-01-06T20:00:00-05:00",
+   "id": "1559007035423596677",
+   "start": "2026-10-12T23:00:00.000Z",
+   "name": "442-28526-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: IQ/SA-3"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1559305936173137974",
+   "start": "2026-10-15T23:00:00.000Z",
+   "name": "442-28826-1900",
+   "units": [
+    "76th vFS",
+    "757th vAS"
+   ],
+   "tasks": [
+    "A-10C II: WS / CAS-1",
+    "A-10C II: IQT / SA-4",
+    "C-130J-30: IQ-4",
+    "A-10C II: MQT / CHECKRIDE"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1560618104231301242",
+   "start": "2026-10-18T23:00:00.000Z",
+   "name": "442-29126-1900",
+   "units": [
+    "757th vAS",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30: IQT-1",
+    "A-10C II: IQ / SA4"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1561872130453405820",
+   "start": "2026-10-22T23:00:00.000Z",
+   "name": "442-29526-1900",
+   "units": [
+    "76th vFS",
+    "757th vAS"
+   ],
+   "tasks": [
+    "A-10C II",
+    "C-130J-30: 757-MQT-1",
+    "A-10C II: iqt / sa2"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1563576388257321072",
+   "start": "2026-10-24T16:00:00.000Z",
+   "name": "442-29726-1200",
+   "units": [
+    "757th vAS"
+   ],
+   "tasks": [
+    "C-130J-30: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1562795898524672012",
+   "start": "2026-10-25T23:00:00.000Z",
+   "name": "442-29826-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: A10C IQT/SA-2",
+    "A-10C II: A10C MQT-SAT-1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1563190026508967939",
+   "start": "2026-10-27T00:00:00.000Z",
+   "name": "442-29926-2000",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: NSAT"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1564241825009504298",
+   "start": "2026-10-29T23:00:00.000Z",
+   "name": "442-30226-1900",
+   "units": [
+    "757th vAS",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30",
+    "A-10C II: GBU-39 training",
+    "A-10C II: CAS1",
+    "A-10C II: SAT3"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1565678785980923945",
+   "start": "2026-10-31T00:00:00.000Z",
+   "name": "442-30326-1900",
+   "units": [
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "AH-64D: Route verification",
+    "A-10C II: NCAS / NSAT"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1566617924083384422",
+   "start": "2026-11-03T01:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1793667600:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1566616843798716419",
+   "start": "2026-11-03T01:00:00.000Z",
+   "name": "Apache DKS Kneeboard",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1566778056671236249",
+   "start": "2026-11-06T00:00:00.000Z",
+   "name": "442-30926-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: A10 MQT | ACBT",
+    "A-10C II: A10 IQT | SA2",
+    "A-10C II: A10 IQT | CR",
+    "A-10C II: A10 MQT | SAT4"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1568067502599184436",
+   "start": "2026-11-07T01:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1794013200:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1567195939947417852",
+   "start": "2026-11-07T01:00:00.000Z",
+   "name": "Wing Command Team Meeting",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1568278062536335381",
+   "start": "2026-11-09T00:00:00.000Z",
+   "name": "442-31226-1900",
+   "units": [
+    "76th vFS",
+    "151st vARB"
+   ],
+   "tasks": [
+    "A-10C II: SA-3",
+    "AH-64D: IQT-4 ROUTE FINDING",
+    "A-10C II: ACBT"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1569466464212095007",
+   "start": "2026-11-09T23:30:00.000Z",
+   "name": "442-31326-1830",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1569318148749004814",
+   "start": "2026-11-13T00:00:00.000Z",
+   "name": "442-31626-1900",
+   "units": [
+    "76th vFS",
+    "151st vARB"
+   ],
+   "tasks": [
+    "A-10C II: Sat checkride",
+    "AH-64D: IQT4 Route building",
+    "A-10C II: SA-3"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1568279011778498586",
+   "start": "2026-11-13T00:00:00.000Z",
+   "name": "442-31626-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1570962857556836426",
+   "start": "2026-11-14T01:00:00.000Z",
+   "name": "442-31726-2000",
+   "units": [
+    "76th vFS",
+    "151st vARB"
+   ],
+   "tasks": [
+    "AH-64D: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1570770340756594811",
+   "start": "2026-11-16T00:00:00.000Z",
+   "name": "442-31926-1900",
+   "units": [
+    "76th vFS",
+    "151st vARB",
+    "757th vAS"
+   ],
+   "tasks": [
+    "A-10C II: SA3",
+    "AH-64D: IQT-2",
+    "C-130J-30",
+    "A-10C II: CAS-1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1571920683477377027",
+   "start": "2026-11-20T00:00:00.000Z",
+   "name": "442-32326-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: MQT",
+    "A-10C II: CAS1/2",
+    "A-10C II: IQT"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1573727572787994676",
+   "start": "2026-11-21T16:00:00.000Z",
+   "name": "442-32526-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1573774398047920230",
+   "start": "2026-11-21T19:00:00.000Z",
+   "name": "442-32526-1400",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1573012404239859894",
+   "start": "2026-11-23T00:00:00.000Z",
+   "name": "442-32626-1900",
+   "units": [
+    "76th vFS",
+    "151st vARB"
+   ],
+   "tasks": [
+    "A-10C II: A10 WS | CAS1",
+    "A-10C II: A10C IQT | SA3",
+    "AH-64D: IQ-1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1574231230319304818",
+   "start": "2026-11-23T20:00:00.000Z",
+   "name": "442-32726-1500",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: A10C IQT | SA3"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1574509083220774946",
+   "start": "2026-11-26T00:00:00.000Z",
+   "name": "442-32926-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: A10 IQT | SA4",
+    "A-10C II: General training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1575861169590116454",
+   "start": "2026-11-30T00:00:00.000Z",
+   "name": "442-33326-1900",
+   "units": [
+    "757th vAS",
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30",
+    "AH-64D: IQT-3",
+    "A-10C II: CAS-1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1576923161260457985",
+   "start": "2026-12-04T00:00:00.000Z",
+   "name": "442-33726-1900",
+   "units": [
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "AH-64D: Training",
+    "A-10C II: CAS 1/ 2",
+    "A-10C II: Cas training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1578759677313814680",
+   "start": "2026-12-07T00:00:00.000Z",
+   "name": "442-34026-1900",
+   "units": [
+    "757th vAS",
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30",
+    "AH-64D",
+    "A-10C II: Db practice",
+    "A-10C II: Cas-cr"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1579465756968620158",
+   "start": "2026-12-11T00:00:00.000Z",
+   "name": "442-34426-1900",
+   "units": [
+    "151st vARB",
+    "76th vFS",
+    "757th vAS"
+   ],
+   "tasks": [
+    "AH-64D",
+    "A-10C II: CAS-2",
+    "AH-64D: Training",
+    "C-130J-30: SA1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1581399427703111741",
+   "start": "2026-12-13T01:00:00.000Z",
+   "name": "General Training",
+   "units": [
+    "151st vARB"
+   ],
+   "tasks": [
+    "AH-64D: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1580961043675480136",
+   "start": "2026-12-14T00:00:00.000Z",
+   "name": "442-34726-1900",
+   "units": [
+    "757th vAS",
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30",
+    "AH-64D",
+    "A-10C II: NCAS"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1581838233740779521",
+   "start": "2026-12-15T01:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1797296400:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1581043931494223883",
+   "start": "2026-12-15T01:00:00.000Z",
+   "name": "DART How To",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1582532915932299346",
+   "start": "2026-12-15T23:30:00.000Z",
+   "name": "GENERAL TRAINING",
+   "units": [
+    "151st vARB"
+   ],
+   "tasks": [
+    "AH-64D: Training"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1582804601139232808",
+   "start": "2026-12-17T17:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1797526800:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1582003652539977779",
+   "start": "2026-12-18T00:00:00.000Z",
+   "name": "442-35126-1900",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10C II: WS | CAS1",
+    "A-10C II: WS | 2FLUG1"
+   ],
+   "kind": "training"
+  },
+  {
+   "id": "1583529377629601915",
+   "start": "2026-12-19T17:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1797699600:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1583544490927456357",
+   "start": "2026-12-19T18:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1797703200:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1582845815335035136",
+   "start": "2026-12-19T18:00:00.000Z",
    "name": "Recruiting interview",
    "units": [],
    "tasks": [],
    "kind": "event"
   },
   {
-   "start": "2027-01-10T19:00:00-05:00",
-   "name": "Forward refueling point",
+   "id": "1583891772814401618",
+   "start": "2026-12-20T17:00:00.000Z",
+   "name": "REMINDER: Event starting <t:1797786000:R>!",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1582062653172355104",
+   "start": "2026-12-20T17:00:00.000Z",
+   "name": "SO/LAO moved to Sunday",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1583498193822416948",
+   "start": "2026-12-21T00:00:00.000Z",
+   "name": "442-35426-1900",
    "units": [
+    "151st vARB",
     "757th vAS",
     "76th vFS"
    ],
    "tasks": [
-    "C-130J-30: Airdrop",
-    "A-10C II: Escort"
+    "AH-64D",
+    "C-130J-30",
+    "A-10A"
    ],
    "kind": "training"
   },
   {
-   "start": "2027-01-17T19:00:00-05:00",
-   "name": "Close air support",
+   "id": "1584621487619575829",
+   "start": "2026-12-25T00:00:00.000Z",
+   "name": "Operation Taurus Spear Fly-In",
    "units": [
-    "76th vFS",
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "AH-64D",
+    "A-10C II: Ferry"
+   ],
+   "kind": "combat"
+  },
+  {
+   "id": "1586891145974124719",
+   "start": "2026-12-28T00:30:00.000Z",
+   "name": "442-36026-1930-OTS-Fly-In",
+   "units": [
     "151st vARB"
    ],
    "tasks": [
-    "A-10C II: CAS",
-    "AH-64D: Attack"
+    "AH-64D"
    ],
    "kind": "combat"
+  },
+  {
+   "id": "1586772800922976369",
+   "start": "2027-01-04T00:00:00.000Z",
+   "name": "Pre-Deployment Briefing",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1586773279455186945",
+   "start": "2027-01-05T00:00:00.000Z",
+   "name": "Pre-Deployment Briefing",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1586774006575534083",
+   "start": "2027-01-06T00:00:00.000Z",
+   "name": "Pre-Deployment Briefing",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
+  },
+  {
+   "id": "1586774336285446267",
+   "start": "2027-01-07T00:00:00.000Z",
+   "name": "Pre-Deployment Breifing",
+   "units": [],
+   "tasks": [],
+   "kind": "event"
   }
  ]
 }

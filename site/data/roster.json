@@ -1,41 +1,162 @@
 {
- "sample": true,
+ "sample": false,
  "members": [
+  {
+   "callsign": "Grunt",
+   "unit": "442 vWG",
+   "aircraft": "",
+   "airframes": [
+    "A-10C II"
+   ],
+   "status": "WG Command Team"
+  },
+  {
+   "callsign": "Mattie8251",
+   "unit": "442 vWG",
+   "aircraft": "",
+   "airframes": [
+    "A-10C II",
+    "C-130J-30",
+    "AH-64D"
+   ],
+   "status": "WG Command Team"
+  },
+  {
+   "callsign": "Papa Flare",
+   "unit": "442 vWG",
+   "aircraft": "",
+   "airframes": [
+    "A-10C II",
+    "C-130J-30"
+   ],
+   "status": "WG Command Team"
+  },
+  {
+   "callsign": "Snoopy",
+   "unit": "442 vWG",
+   "aircraft": "",
+   "airframes": [
+    "A-10C II"
+   ],
+   "status": "WG Command Team"
+  },
+  {
+   "callsign": "Stash",
+   "unit": "442 vWG",
+   "aircraft": "",
+   "airframes": [
+    "A-10C II",
+    "AH-64D"
+   ],
+   "status": "WG Command Team"
+  },
+  {
+   "callsign": "Brooklyn",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Line Pilot"
+  },
+  {
+   "callsign": "Caddo",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Student"
+  },
+  {
+   "callsign": "Cheezemad.76vFS.RETIRED",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Line Pilot"
+  },
+  {
+   "callsign": "Deadhead",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Student"
+  },
+  {
+   "callsign": "Grunt",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Sq Command Team · Flight Examiner"
+  },
+  {
+   "callsign": "Heinz",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Student"
+  },
+  {
+   "callsign": "Mattie8251",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Sq Command Team · Flight Examiner"
+  },
+  {
+   "callsign": "Melt-Down",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Student"
+  },
+  {
+   "callsign": "Motown",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Line Pilot"
+  },
+  {
+   "callsign": "Papa Flare",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Sq Command Team · Flight Examiner"
+  },
   {
    "callsign": "Snoopy",
    "unit": "76th vFS",
    "aircraft": "A-10C II",
-   "status": "Flight lead"
+   "status": "Sq Command Team · Flight Examiner"
   },
   {
-   "callsign": "Sample 2",
+   "callsign": "Stash",
    "unit": "76th vFS",
    "aircraft": "A-10C II",
-   "status": "Mission qualified"
+   "status": "Line Pilot"
   },
   {
-   "callsign": "Sample 3",
-   "unit": "76th vFS",
-   "aircraft": "A-10C II",
-   "status": "In training"
-  },
-  {
-   "callsign": "Sample 4",
+   "callsign": "Mattie8251",
    "unit": "757th vAS",
    "aircraft": "C-130J-30",
-   "status": "Mission qualified"
+   "status": "Sq Command Team · Flight Examiner"
   },
   {
-   "callsign": "Sample 5",
+   "callsign": "Papa Flare",
+   "unit": "757th vAS",
+   "aircraft": "C-130J-30",
+   "status": "Line Pilot"
+  },
+  {
+   "callsign": "Saintiron",
+   "unit": "757th vAS",
+   "aircraft": "C-130J-30",
+   "status": "Student"
+  },
+  {
+   "callsign": "Mattie8251",
    "unit": "151st vARB",
    "aircraft": "AH-64D",
-   "status": "Mission qualified"
+   "status": "Line Pilot"
   },
   {
-   "callsign": "Sample 6",
-   "unit": "2nd vGSAB",
-   "aircraft": "CH-47F",
-   "status": "In training"
+   "callsign": "Motown",
+   "unit": "151st vARB",
+   "aircraft": "AH-64D",
+   "status": "Line Pilot"
+  },
+  {
+   "callsign": "Stash",
+   "unit": "151st vARB",
+   "aircraft": "AH-64D",
+   "status": "Line Pilot"
   }
  ]
 }
