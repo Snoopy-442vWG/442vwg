@@ -11,7 +11,7 @@
    "status": "WG Command Team"
   },
   {
-   "callsign": "Mattie8251",
+   "callsign": "Matty",
    "unit": "442 vWG",
    "aircraft": "",
    "airframes": [
@@ -63,12 +63,6 @@
    "status": "Student"
   },
   {
-   "callsign": "Cheezemad.76vFS.RETIRED",
-   "unit": "76th vFS",
-   "aircraft": "A-10C II",
-   "status": "Line Pilot"
-  },
-  {
    "callsign": "Deadhead",
    "unit": "76th vFS",
    "aircraft": "A-10C II",
@@ -87,7 +81,7 @@
    "status": "Student"
   },
   {
-   "callsign": "Mattie8251",
+   "callsign": "Matty",
    "unit": "76th vFS",
    "aircraft": "A-10C II",
    "status": "Sq Command Team · Flight Examiner"
@@ -123,7 +117,7 @@
    "status": "Line Pilot"
   },
   {
-   "callsign": "Mattie8251",
+   "callsign": "Matty",
    "unit": "757th vAS",
    "aircraft": "C-130J-30",
    "status": "Sq Command Team · Flight Examiner"
@@ -141,7 +135,7 @@
    "status": "Student"
   },
   {
-   "callsign": "Mattie8251",
+   "callsign": "Matty",
    "unit": "151st vARB",
    "aircraft": "AH-64D",
    "status": "Line Pilot"

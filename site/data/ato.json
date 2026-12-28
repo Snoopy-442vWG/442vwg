@@ -37,14 +37,6 @@
    "kind": "training"
   },
   {
-   "id": "1555303587909996756",
-   "start": "2026-10-04T23:00:00.000Z",
-   "name": "Weekly Sunday Flight Night",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
    "id": "1557118125864910869",
    "start": "2026-10-07T00:00:00.000Z",
    "name": "Stash Student O/Germany LAO",
@@ -205,14 +197,6 @@
    "kind": "training"
   },
   {
-   "id": "1566617924083384422",
-   "start": "2026-11-03T01:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1793667600:R>!",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
    "id": "1566616843798716419",
    "start": "2026-11-03T01:00:00.000Z",
    "name": "Apache DKS Kneeboard",
@@ -234,14 +218,6 @@
     "A-10C II: A10 MQT | SAT4"
    ],
    "kind": "training"
-  },
-  {
-   "id": "1568067502599184436",
-   "start": "2026-11-07T01:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1794013200:R>!",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
   },
   {
    "id": "1567195939947417852",
@@ -507,14 +483,6 @@
    "kind": "training"
   },
   {
-   "id": "1581838233740779521",
-   "start": "2026-12-15T01:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1797296400:R>!",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
    "id": "1581043931494223883",
    "start": "2026-12-15T01:00:00.000Z",
    "name": "DART How To",
@@ -535,14 +503,6 @@
    "kind": "training"
   },
   {
-   "id": "1582804601139232808",
-   "start": "2026-12-17T17:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1797526800:R>!",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
    "id": "1582003652539977779",
    "start": "2026-12-18T00:00:00.000Z",
    "name": "442-35126-1900",
@@ -556,33 +516,9 @@
    "kind": "training"
   },
   {
-   "id": "1583529377629601915",
-   "start": "2026-12-19T17:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1797699600:R>!",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
-   "id": "1583544490927456357",
-   "start": "2026-12-19T18:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1797703200:R>!",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
    "id": "1582845815335035136",
    "start": "2026-12-19T18:00:00.000Z",
    "name": "Recruiting interview",
-   "units": [],
-   "tasks": [],
-   "kind": "event"
-  },
-  {
-   "id": "1583891772814401618",
-   "start": "2026-12-20T17:00:00.000Z",
-   "name": "REMINDER: Event starting <t:1797786000:R>!",
    "units": [],
    "tasks": [],
    "kind": "event"
