@@ -279,7 +279,7 @@
    "tasks": [
     "A-10C II: Training"
    ],
-   "kind": "training"
+   "kind": "combat"
   },
   {
    "id": "1570962857556836426",
@@ -570,6 +570,22 @@
    ],
    "tasks": [
     "AH-64D"
+   ],
+   "kind": "combat"
+  },
+  {
+   "id": "1587199295872827497",
+   "start": "2027-01-04T00:00:00.000Z",
+   "name": "442-00327-1900",
+   "units": [
+    "757th vAS",
+    "151st vARB",
+    "76th vFS"
+   ],
+   "tasks": [
+    "C-130J-30: Ferry flight",
+    "AH-64D: Ferry flight",
+    "A-10C II: Ferry flight"
    ],
    "kind": "combat"
   },
