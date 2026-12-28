@@ -146,14 +146,19 @@ const missions = [...new Map([...kept, ...ato, ...calendar].map(e => [e.id, e]))
 
 // ---- Roster: read from roles ----
 const roles = await get('/roles');
+const roleProblems = [];
 const id = name => {
   const hit = roles.filter(r => r.name.trim().toLowerCase() === name.trim().toLowerCase());
-  if (hit.length !== 1) throw new Error(`Found ${hit.length} Discord roles named "${name}". Fix the name in discord/config.json.`);
-  return hit[0].id;
+  if (hit.length === 1) return hit[0].id;
+  const key = simple(name), stem = key.replace(/s$/, '');
+  const near = roles.map(r => r.name).filter(n => { const k = simple(n); return k === key || k.replace(/s$/, '') === stem; });
+  roleProblems.push(`"${name}": found ${hit.length}${near.length ? `; similar: ${near.map(n => `"${n}"`).join(', ')}` : ''}`);
+  return null;
 };
 const units = cfg.units.map(u => ({ ...u, id: id(u.role) }));
 const statuses = cfg.statuses.map(s => ({ ...s, id: id(s.role) }));
 const wingCmd = cfg.wingCommand ? { ...cfg.wingCommand, id: id(cfg.wingCommand.role) } : null;
+if (roleProblems.length) throw new Error(`These role names in discord/config.json don't match exactly one Discord role:\n  ${roleProblems.join('\n  ')}`);
 
 const people = [];
 for (let after = '0'; ;) {
