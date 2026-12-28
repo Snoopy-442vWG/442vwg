@@ -131,7 +131,7 @@ The site keeps its last good version, and the reason is in the **Actions** log.
 - **Posts arrived empty**: Message Content Intent is off.
 - **Can see 0 channels**: the bot lacks View Channel or Read Message History on that channel.
 - **Role names don't match**: the error lists every role name in `discord/config.json` that does not match Discord exactly.
-- **Fetching artifact metadata failed** or **Multiple artifacts named github-pages**: a GitHub hiccup. Start a fresh run (Actions, Website, Run workflow) rather than Re-run jobs.
+- **Fetching artifact metadata failed** or **Found 0 artifacts**: a GitHub timing hiccup. The workflow waits a minute and retries once by itself. If both tries fail, start a fresh run (Actions, Website, Run workflow) rather than Re-run jobs, which gives **Multiple artifacts named github-pages**.
 - **DNS check unsuccessful** in Settings, Pages: check the five Namecheap records above, wait 30 to 60 minutes and choose Check again.
 
 Each failed run emails you, and the schedule retries every 30 minutes.
