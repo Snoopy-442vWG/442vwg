@@ -119,7 +119,9 @@ const ato = (await posts(channels, cfg.atoChannel)).flatMap(e => {
   if (/^disregard$/i.test(title) || /^disregard$/i.test(name)) return [];
   if (archived && seatsFilled(e) === 0) return [];                    // archived with no one signed up: never flew
   const read = readAto(e);
-  const kind = tags.has('training') ? 'training' : tags.has('operation') ? 'combat' : before?.kind || mapKind(e);
+  // [Training] in the title = training. DKS does not always add [Operation], so anything else is combat.
+  // An archived post keeps the type it had while it was live, because DKS rewrites archived titles.
+  const kind = tags.has('training') ? 'training' : archived && before?.kind ? before.kind : 'combat';
   return [{
     id: e.id, start: start.toISOString(), name: title,
     units: read.units.length ? read.units : before?.units || [],
