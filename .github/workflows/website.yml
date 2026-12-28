@@ -2,7 +2,7 @@ name: Website
 on:
   push: { branches: [main] }
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '0,30 * * * *'
   workflow_dispatch:
 permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: website, cancel-in-progress: false }
