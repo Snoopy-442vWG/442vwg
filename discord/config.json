@@ -4,7 +4,9 @@
   "historyStart": "2026-10-01T00:00:00-04:00",
   "calendarHide": [
     "442 vWG Thursday Flight Night",
-    "442 vWG Sunday Flight Night"
+    "442 vWG Sunday Flight Night",
+    "Weekly Thursday Flight Night",
+    "Weekly Sunday Flight Night"
   ],
   "calendarRename": [
     {
@@ -290,5 +292,14 @@
         247
       ]
     }
-  }
+  },
+  "calendarSkipStarting": [
+    "REMINDER:"
+  ],
+  "callsignFix": {
+    "Mattie8251": "Matty"
+  },
+  "skipNicknamesWith": [
+    "RETIRED"
+  ]
 }

@@ -135,6 +135,8 @@ const calendar = (await posts(channels, cfg.calendarChannel)).flatMap(e => {
   seen.add(e.id);
   const start = startOf(e), name = plain(e.title);
   if (!name || !start || start < from || hidden.has(simple(name))) return [];
+  // Apollo's own reminder posts ("REMINDER: Event starting …") repeat an event that is already listed.
+  if ((cfg.calendarSkipStarting || []).some(x => name.toLowerCase().startsWith(x.toLowerCase()))) return [];
   return [{ id: e.id, start: start.toISOString(), name: cfg.calendarRename.find(r => has(name, r.contains))?.showAs || name, units: [], tasks: [], kind: 'event' }];
 });
 
@@ -174,7 +176,11 @@ const members = people.filter(p => !p.user.bot).flatMap(p => {
   const wing = wingCmd && p.roles.includes(wingCmd.id);
   if (!mine.length && !wing) return [];
   // Server nickname only: account names were never cleared for the public site.
-  const nick = p.nick || '', callsign = (pattern ? nick.match(pattern)?.[1] : nick)?.trim();
+  const nick = p.nick || '';
+  // Retired members keep their roles but are left off the public roster.
+  if ((cfg.skipNicknamesWith || []).some(x => nick.toLowerCase().includes(x.toLowerCase()))) return [];
+  const raw = (pattern ? nick.match(pattern)?.[1] : nick)?.trim();
+  const callsign = cfg.callsignFix?.[raw] || raw;
   if (!callsign) { skipped++; return []; }
   // Labels such as Command Team or Student. A label with a "unit" shows only in that unit's entry.
   const tag = u => {
