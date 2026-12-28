@@ -9,7 +9,7 @@ concurrency: { group: website, cancel-in-progress: false }
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v7
         with: { ref: main }
@@ -37,8 +37,19 @@ jobs:
         run: |
           pip install --quiet numpy==2.5.5 opencv-python-headless==5.1.0.95 pillow==13.0.0
           python scripts/patches.py
+      - name: Leave original photos out of the upload
+        # The site only shows the web copies in media/web and noseart/web. The originals stay in the repository.
+        run: find site/media site/noseart -maxdepth 1 -type f -delete
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with: { path: site }
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub sometimes reports the upload as missing for a short while ("Found 0 artifacts"). Wait and try once more.
+      - name: Wait before retrying the deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
