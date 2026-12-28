@@ -81,6 +81,10 @@ The first run also adds past events from 1 October 2026 onward, as set by `histo
 
 Pilot names, RSVPs and RSVP notes, attendees, event creators, descriptions, seats, server names, links and planning notes are never copied. **Titles in both channels are public,** so keep private details out of them.
 
+### Flight-night placeholders
+
+The calendar view shows "442 vWG Thursday Flight Night" and "442 vWG Sunday Flight Night" at 7:00 PM Eastern on every upcoming Thursday and Sunday, outlined with a dashed line. A placeholder disappears as soon as an ATO (training or combat sortie) is posted for that night. Placeholders never appear in the Upcoming sorties/events list. To change the nights or the time, edit the `nights` and `at19` lines in `site/index.html`.
+
 ### Colors on the missions list and calendar
 
 - **Green:** `[Training]` ATOs. **Red:** `[Operation]` ATOs. **Blue:** everything from the calendar channel (meetings, interviews, classes).
