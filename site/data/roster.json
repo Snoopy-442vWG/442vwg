@@ -135,6 +135,12 @@
    "status": "Student"
   },
   {
+   "callsign": "CRASHGT",
+   "unit": "151st vARB",
+   "aircraft": "AH-64D",
+   "status": "Student"
+  },
+  {
    "callsign": "Mattie8251",
    "unit": "151st vARB",
    "aircraft": "AH-64D",
@@ -150,7 +156,7 @@
    "callsign": "Stash",
    "unit": "151st vARB",
    "aircraft": "AH-64D",
-   "status": "Line Pilot"
+   "status": "Sq Command Team"
   }
  ]
 }
