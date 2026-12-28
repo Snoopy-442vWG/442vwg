@@ -81,6 +81,10 @@ The first run also adds past events from 1 October 2026 onward, as set by `histo
 
 Pilot names, RSVPs and RSVP notes, attendees, event creators, descriptions, seats, server names, links and planning notes are never copied. **Titles in both channels are public,** so keep private details out of them.
 
+### ATO text
+
+For upcoming ATOs, the text a planner writes under the ATO title (down to "Open in DKS") shows under the squadrons in the Upcoming sorties/events list. Links, mentions, emoji, timestamps and any line mentioning a password are removed. Past and archived ATOs keep no text, because the data file is public and old posts hold planning notes. Anything written there is public, so leave names and internal notes out.
+
 ### Flight-night placeholders
 
 The calendar view shows "442 vWG Thursday Flight Night" and "442 vWG Sunday Flight Night" at 7:00 PM Eastern on every upcoming Thursday and Sunday, outlined with a dashed line. A placeholder disappears as soon as an ATO (training or combat sortie) is posted for that night. Placeholders never appear in the Upcoming sorties/events list. To change the nights or the time, edit the `nights` and `at19` lines in `site/index.html`.
