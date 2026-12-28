@@ -1,0 +1,41 @@
+{
+ "sample": true,
+ "members": [
+  {
+   "callsign": "Snoopy",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Flight lead"
+  },
+  {
+   "callsign": "Sample 2",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "Mission qualified"
+  },
+  {
+   "callsign": "Sample 3",
+   "unit": "76th vFS",
+   "aircraft": "A-10C II",
+   "status": "In training"
+  },
+  {
+   "callsign": "Sample 4",
+   "unit": "757th vAS",
+   "aircraft": "C-130J-30",
+   "status": "Mission qualified"
+  },
+  {
+   "callsign": "Sample 5",
+   "unit": "151st vARB",
+   "aircraft": "AH-64D",
+   "status": "Mission qualified"
+  },
+  {
+   "callsign": "Sample 6",
+   "unit": "2nd vGSAB",
+   "aircraft": "CH-47F",
+   "status": "In training"
+  }
+ ]
+}

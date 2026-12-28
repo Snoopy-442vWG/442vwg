@@ -1,0 +1,294 @@
+{
+  "atoChannel": "ato",
+  "calendarChannel": "calendar",
+  "historyStart": "2026-10-01T00:00:00-04:00",
+  "calendarHide": [
+    "442 vWG Thursday Flight Night",
+    "442 vWG Sunday Flight Night"
+  ],
+  "calendarRename": [
+    {
+      "contains": "interview",
+      "showAs": "Recruiting interview"
+    }
+  ],
+  "aircraft": {
+    "a10c": {
+      "name": "A-10C II",
+      "unit": "76th vFS"
+    },
+    "a10cii": {
+      "name": "A-10C II",
+      "unit": "76th vFS"
+    },
+    "a10c2": {
+      "name": "A-10C II",
+      "unit": "76th vFS"
+    },
+    "a10a": {
+      "name": "A-10A",
+      "unit": "76th vFS"
+    },
+    "c130j": {
+      "name": "C-130J-30",
+      "unit": "757th vAS"
+    },
+    "ah64d": {
+      "name": "AH-64D",
+      "unit": "151st vARB"
+    },
+    "ch47f": {
+      "name": "CH-47F",
+      "unit": "2nd vGSAB"
+    }
+  },
+  "units": [
+    {
+      "role": "A10C Pilot",
+      "unit": "76th vFS",
+      "aircraft": "A-10C II",
+      "patch": {
+        "template": "patches/templates/76vFS.png",
+        "nameBox": [
+          700,
+          540,
+          1610,
+          712
+        ],
+        "color": [
+          232,
+          10,
+          12
+        ],
+        "variants": [
+          {
+            "status": "Sq Command Team",
+            "template": "patches/templates/76vFS-command.png",
+            "nameBox": [
+              700,
+              537,
+              1610,
+              709
+            ]
+          }
+        ]
+      },
+      "outline": "patches/outlines/a10c.png"
+    },
+    {
+      "role": "C130J Pilot",
+      "unit": "757th vAS",
+      "aircraft": "C-130J-30",
+      "patch": {
+        "template": "patches/templates/757vAS.png",
+        "nameBox": [
+          800,
+          532,
+          1610,
+          704
+        ],
+        "color": [
+          245,
+          245,
+          247
+        ],
+        "variants": [
+          {
+            "status": "Sq Command Team",
+            "template": "patches/templates/757vAS-command.png",
+            "nameBox": [
+              800,
+              532,
+              1610,
+              704
+            ]
+          }
+        ]
+      },
+      "outline": "patches/outlines/c130j.png"
+    },
+    {
+      "role": "AH64D Pilot/Gunner",
+      "unit": "151st vARB",
+      "aircraft": "AH-64D",
+      "patch": {
+        "template": "patches/templates/151vARB.png",
+        "nameBox": [
+          790,
+          536,
+          1610,
+          708
+        ],
+        "color": [
+          245,
+          245,
+          247
+        ],
+        "variants": [
+          {
+            "status": "Sq Command Team",
+            "template": "patches/templates/151vARB-command.png",
+            "nameBox": [
+              791,
+              536,
+              1611,
+              708
+            ]
+          }
+        ]
+      },
+      "outline": "patches/outlines/ah64d.png"
+    },
+    {
+      "role": "CH47F Pilots",
+      "unit": "2nd vGSAB",
+      "aircraft": "CH-47F",
+      "patch": {
+        "template": "patches/templates/2vGSAB.png",
+        "nameBox": [
+          790,
+          536,
+          1610,
+          708
+        ],
+        "color": [
+          250,
+          205,
+          20
+        ],
+        "variants": [
+          {
+            "status": "Sq Command Team",
+            "template": "patches/templates/2vGSAB-command.png",
+            "nameBox": [
+              791,
+              539,
+              1611,
+              711
+            ]
+          }
+        ]
+      },
+      "outline": "patches/outlines/ch47f.png"
+    }
+  ],
+  "statuses": [
+    {
+      "role": "76th Command",
+      "status": "Sq Command Team",
+      "unit": "76th vFS"
+    },
+    {
+      "role": "757th Command",
+      "status": "Sq Command Team",
+      "unit": "757th vAS"
+    },
+    {
+      "role": "151st Command",
+      "status": "Sq Command Team",
+      "unit": "151st vARB"
+    },
+    {
+      "role": "2nd Command",
+      "status": "Sq Command Team",
+      "unit": "2nd vGSAB"
+    },
+    {
+      "role": "A10 FE",
+      "status": "Flight Examiner",
+      "unit": "76th vFS"
+    },
+    {
+      "role": "C130 FE",
+      "status": "Flight Examiner",
+      "unit": "757th vAS"
+    },
+    {
+      "role": "AH64 FE",
+      "status": "Flight Examiner",
+      "unit": "151st vARB"
+    },
+    {
+      "role": "A10C Student",
+      "status": "Student",
+      "unit": "76th vFS"
+    },
+    {
+      "role": "C130J Student",
+      "status": "Student",
+      "unit": "757th vAS"
+    },
+    {
+      "role": "AH64D Student",
+      "status": "Student",
+      "unit": "151st vARB"
+    }
+  ],
+  "defaultStatus": "",
+  "callsignPattern": "^(.+?)(?:\\.\\d+\\s?v[A-Za-z]+(?:\\s?/\\s?\\d+\\s?v[A-Za-z]+)*)?$",
+  "maps": {
+    "training": [
+      "Germany",
+      "Nevada",
+      "NTTR",
+      "Guam",
+      "Marianas"
+    ],
+    "combat": [
+      "Caucasus",
+      "Syria",
+      "Persian Gulf",
+      "Sinai",
+      "Afghanistan",
+      "Iraq",
+      "Kola",
+      "South Atlantic",
+      "Falklands",
+      "Normandy",
+      "Channel"
+    ],
+    "ifUnknown": "training"
+  },
+  "servers": {
+    "442 vWG DS1": "training",
+    "442 vWG DS2": "combat"
+  },
+  "lineLabel": {
+    "status": "Line Pilot",
+    "unless": [
+      "Sq Command Team",
+      "Student",
+      "Flight Examiner"
+    ]
+  },
+  "wingCommand": {
+    "role": "Command Team",
+    "unit": "442 vWG",
+    "status": "WG Command Team",
+    "patch": {
+      "template": "patches/templates/442vWG-command.png",
+      "nameBox": [
+        700,
+        536,
+        1630,
+        708
+      ],
+      "color": [
+        252,
+        211,
+        3
+      ],
+      "aircraftBox": [
+        700,
+        95,
+        1630,
+        470
+      ],
+      "aircraftEdge": [
+        245,
+        245,
+        247
+      ]
+    }
+  }
+}
