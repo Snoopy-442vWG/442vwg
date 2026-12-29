@@ -135,15 +135,13 @@ Works the same way as Media, from the `site/noseart` folder. Name files like `20
 - `patches/blanks/39vRQS-blank.png` and `39vRQS-command-blank.png` are the 39th vRQS blanks (Discord role `39th Command`), saved for when it replaces the 757th vAS. It isn't used yet.
 - Name font: Oswald Bold (SIL Open Font License, see `patches/fonts/OFL-Oswald.txt`).
 
-## NOTAM versions
+## Mod versions (Open Mod Manager)
 
-On every run the bot also reads the NOTAMs channel and fills the FAQ answer "Which versions should I be running?" with the latest version of DCS World, SRS and each required mod. It only reads posts whose code block starts with `NOTAM`, and only keeps the item name, version number and audience ("NOTAM FOR ALL 76 vFS MEMBERS" shows as 76 vFS). Links and the rest of the post stay in Discord.
+On every run the bot reads the Wing's two Open Mod Manager repository files and fills the FAQ answer "Which versions of DCS World and mods is the Wing currently using?" with each package's name and version, split into the DCS folder and the Saved Games folder.
 
-- The items and the names a NOTAM might use for each are listed under `notams` in `discord/config.json`. Add a line there for a new mod.
-- The version number has to come after the item's name in the same sentence, for example "SRS UPDATED (2.5.0.1)" or "GBU-39 mod has upgraded to 1.1.2." Upper or lower case, spaces and hyphens don't matter ("A10C skinpack" still matches "A-10C Skin Pack").
-- A mod that isn't on the list still shows, under the name used in the NOTAM, when the post says "<name> has been updated to <version>" or "<NAME> UPDATED (<version>)". The run log then shows a notice so you can add it to the list.
-- Lines with a word from `ignore` ("mission") are skipped, so mission updates don't show.
-- If the bot can't read the channel, the run still updates the ATOs and roster and shows a warning; the site keeps the last versions.
+- The repository addresses are the GitHub secrets `OMM_REPO_DCS` and `OMM_REPO_SAVEDGAMES` (the full address of each `.omx` file). They are never written to a file or the run log.
+- Names come from each package's OMM identity. A leading "(ALL)" shows as All members, "(76_vFS)" as 76 vFS, and "Optional" adds "(optional)". Rename a package in OMM to change how it shows.
+- If a repository can't be read, the rest of the run still works, a warning shows in the log and the site keeps the last list.
 
 ## Membership FAQ
 
