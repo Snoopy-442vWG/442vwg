@@ -298,5 +298,44 @@
   ],
   "skipNicknamesWith": [
     "RETIRED"
-  ]
+  ],
+  "notams": {
+    "channel": "notams",
+    "note": "Versions of DCS World, SRS, JAFDTC and DART are read from code blocks in this channel that start with NOTAM. Each item lists the names a NOTAM might use for it (spaces, hyphens and upper or lower case don't matter); the newest NOTAM with a version number after one of those names wins. Mods come from Open Mod Manager instead.",
+    "ignore": [
+      "mission",
+      "missions"
+    ],
+    "items": [
+      {
+        "name": "DCS World",
+        "match": [
+          "DCS World",
+          "Dedicated servers",
+          "DCS"
+        ]
+      },
+      {
+        "name": "SRS",
+        "match": [
+          "SRS",
+          "SimpleRadio Standalone",
+          "Simple Radio Standalone"
+        ]
+      },
+      {
+        "name": "JAFDTC (442 vWG)",
+        "match": [
+          "JAFDTC"
+        ]
+      },
+      {
+        "name": "DART",
+        "match": [
+          "DART",
+          "Delivery Analysis & Reference Tool"
+        ]
+      }
+    ]
+  }
 }
