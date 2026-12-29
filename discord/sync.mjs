@@ -2,6 +2,7 @@
 // It only sends GET requests. It never posts to or changes the server.
 import { readFile, writeFile } from 'node:fs/promises';
 import { readNotams } from './notam.mjs';
+import { readOmm } from './omm.mjs';
 
 const { DISCORD_BOT_TOKEN: token, DISCORD_GUILD_ID: guild } = process.env;
 const api = process.env.DISCORD_API || 'https://discord.com/api/v10';
@@ -260,6 +261,28 @@ if (cfg.notams?.items?.length) {
     if (added.length) console.log(`::notice::Not on the NOTAM list in discord/config.json, shown as written: ${added.map(i => `${i.name} ${i.version}`).join(', ')}. Add them to the list to control their names.`);
   } catch (e) {
     console.log(`::warning::NOTAM versions were not updated: ${e.message}. The site keeps the last ones.`);
+  }
+}
+// Open Mod Manager: package names and versions from the Wing's two repository files. The addresses are
+// GitHub secrets and are never written to a file or the log. A problem here never stops the rest.
+{
+  const repos = [['DCS', process.env.OMM_REPO_DCS], ['Saved Games', process.env.OMM_REPO_SAVEDGAMES]].filter(r => r[1]);
+  const done = [];
+  for (const [label, url] of repos) {
+    try {
+      const r = await fetch(url.trim(), { headers: { 'User-Agent': '442vWG-website' } });
+      if (!r.ok) throw new Error(`answered ${r.status}`);
+      const { packages, shape } = readOmm(await r.text());
+      console.log(`OMM ${label}: ${packages.length} packages. File layout: ${shape.slice(0, 600)}`);
+      if (!packages.length) throw new Error('no packages could be read');
+      done.push({ label, packages });
+    } catch (e) {
+      console.log(`::warning::The OMM ${label} repository couldn't be read (${e.message}). The site keeps the last list.`);
+    }
+  }
+  if (repos.length && done.length === repos.length) {
+    await writeFile(`${out}/omm.json`, JSON.stringify({ sample: false, repos: done }, null, 1) + '\n');
+    console.log(`OMM packages saved: ${done.map(d => d.packages.map(p => `${p.name} ${p.version}`).join(', ')).join(' | ')}.`);
   }
 }
 await save('ato.json', { sample: false, missions });

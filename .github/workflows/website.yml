@@ -17,6 +17,8 @@ jobs:
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+          OMM_REPO_DCS: ${{ secrets.OMM_REPO_DCS }}
+          OMM_REPO_SAVEDGAMES: ${{ secrets.OMM_REPO_SAVEDGAMES }}
         run: node discord/sync.mjs
       - name: Save changes
         run: |
