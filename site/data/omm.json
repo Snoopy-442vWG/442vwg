@@ -1,1 +1,110 @@
-{"sample": true, "repos": []}
+{
+ "sample": false,
+ "repos": [
+  {
+   "label": "DCS",
+   "packages": [
+    {
+     "name": "442 vWG A-10C AN ALE-40V CMS Dispense Programs",
+     "version": "23.10.09",
+     "for": "76 vFS"
+    },
+    {
+     "name": "442 vWG A10C II Upgrade",
+     "version": "18.12.26",
+     "for": "All members"
+    },
+    {
+     "name": "442 vWG HMCS Mod",
+     "version": "22.10.17",
+     "for": "76 vFS"
+    },
+    {
+     "name": "442 vWG TAD Mod",
+     "version": "23.10.18",
+     "for": "76 vFS"
+    },
+    {
+     "name": "Daza7's LAU-131",
+     "version": "28.02.21",
+     "for": "76 vFS Optional"
+    }
+   ]
+  },
+  {
+   "label": "Saved Games",
+   "packages": [
+    {
+     "name": "442 vWG 28 vECAB Skin Pack",
+     "version": "26.11.09",
+     "for": "All members"
+    },
+    {
+     "name": "442 vWG A-10C Payload Presets",
+     "version": "09.10.26",
+     "for": "76 vFS Optional"
+    },
+    {
+     "name": "442 vWG A10C Skin Pack",
+     "version": "26.11.04",
+     "for": "All members"
+    },
+    {
+     "name": "442 vWG C130J Skin Pack",
+     "version": "26.09.26",
+     "for": "All members"
+    },
+    {
+     "name": "442 vWG HAS3 TABVEE",
+     "version": "26.10.31",
+     "for": "All members"
+    },
+    {
+     "name": "442 vWG Support Assets Skin Pack",
+     "version": "04.02.26",
+     "for": "All members"
+    },
+    {
+     "name": "476 Range Targets",
+     "version": "4.11.19",
+     "for": "All members"
+    },
+    {
+     "name": "A-10CII GBU-39",
+     "version": "1.1.2",
+     "for": "All members"
+    },
+    {
+     "name": "CAM Guam Skins",
+     "version": "10.10.26",
+     "for": "All members"
+    },
+    {
+     "name": "Civil Aircraft Mod",
+     "version": "0.87.7",
+     "for": "All members"
+    },
+    {
+     "name": "Essential 455 vAEW 561st F16 Common skins",
+     "version": "1.1",
+     "for": "All members"
+    },
+    {
+     "name": "HighDigitSAMs-Ultimate-Compilation",
+     "version": "1.4.5",
+     "for": "All members"
+    },
+    {
+     "name": "Military Aircraft Mod",
+     "version": "1.7.1",
+     "for": "All members"
+    },
+    {
+     "name": "SAMSitesAssetPackBeta",
+     "version": "0.0.19",
+     "for": "All members"
+    }
+   ]
+  }
+ ]
+}
