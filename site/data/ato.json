@@ -19,7 +19,8 @@
    "tasks": [
     "A-10C II: IQT SA1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 4
   },
   {
    "id": "1553768401929904178",
@@ -34,7 +35,8 @@
     "A-10C II: B-course",
     "A-10C II"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 6
   },
   {
    "id": "1557118125864910869",
@@ -55,7 +57,8 @@
     "A-10C II: Training",
     "A-10C II: NSAT"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 6
   },
   {
    "id": "1557809821187837974",
@@ -70,7 +73,8 @@
     "C-130J-30: IQ2",
     "A-10C II: IQ/SA-1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1559007035423596677",
@@ -82,7 +86,8 @@
    "tasks": [
     "A-10C II: IQ/SA-3"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 2
   },
   {
    "id": "1559305936173137974",
@@ -98,7 +103,8 @@
     "C-130J-30: IQ-4",
     "A-10C II: MQT / CHECKRIDE"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 7
   },
   {
    "id": "1560618104231301242",
@@ -112,7 +118,8 @@
     "C-130J-30: IQT-1",
     "A-10C II: IQ / SA4"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 4
   },
   {
    "id": "1561872130453405820",
@@ -127,7 +134,8 @@
     "C-130J-30: 757-MQT-1",
     "A-10C II: iqt / sa2"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 7
   },
   {
    "id": "1563576388257321072",
@@ -139,7 +147,8 @@
    "tasks": [
     "C-130J-30: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 1
   },
   {
    "id": "1562795898524672012",
@@ -152,7 +161,8 @@
     "A-10C II: A10C IQT/SA-2",
     "A-10C II: A10C MQT-SAT-1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 4
   },
   {
    "id": "1563190026508967939",
@@ -164,7 +174,8 @@
    "tasks": [
     "A-10C II: NSAT"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 2
   },
   {
    "id": "1564241825009504298",
@@ -180,7 +191,8 @@
     "A-10C II: CAS1",
     "A-10C II: SAT3"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 6
   },
   {
    "id": "1565678785980923945",
@@ -194,7 +206,8 @@
     "AH-64D: Route verification",
     "A-10C II: NCAS / NSAT"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1566616843798716419",
@@ -217,7 +230,8 @@
     "A-10C II: A10 IQT | CR",
     "A-10C II: A10 MQT | SAT4"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 7
   },
   {
    "id": "1567195939947417852",
@@ -240,7 +254,8 @@
     "AH-64D: IQT-4 ROUTE FINDING",
     "A-10C II: ACBT"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 4
   },
   {
    "id": "1569466464212095007",
@@ -252,7 +267,8 @@
    "tasks": [
     "A-10C II: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 2
   },
   {
    "id": "1569318148749004814",
@@ -267,7 +283,8 @@
     "AH-64D: IQT4 Route building",
     "A-10C II: SA-3"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 6
   },
   {
    "id": "1568279011778498586",
@@ -279,7 +296,8 @@
    "tasks": [
     "A-10C II: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 6
   },
   {
    "id": "1570962857556836426",
@@ -292,7 +310,8 @@
    "tasks": [
     "AH-64D: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 3
   },
   {
    "id": "1570770340756594811",
@@ -309,7 +328,8 @@
     "C-130J-30",
     "A-10C II: CAS-1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 4
   },
   {
    "id": "1571920683477377027",
@@ -323,7 +343,8 @@
     "A-10C II: CAS1/2",
     "A-10C II: IQT"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 6
   },
   {
    "id": "1573727572787994676",
@@ -335,7 +356,8 @@
    "tasks": [
     "A-10C II"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 2
   },
   {
    "id": "1573774398047920230",
@@ -347,7 +369,8 @@
    "tasks": [
     "A-10C II: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 1
   },
   {
    "id": "1573012404239859894",
@@ -362,7 +385,8 @@
     "A-10C II: A10C IQT | SA3",
     "AH-64D: IQ-1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1574231230319304818",
@@ -374,7 +398,8 @@
    "tasks": [
     "A-10C II: A10C IQT | SA3"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 2
   },
   {
    "id": "1574509083220774946",
@@ -387,7 +412,8 @@
     "A-10C II: A10 IQT | SA4",
     "A-10C II: General training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 3
   },
   {
    "id": "1575861169590116454",
@@ -403,7 +429,8 @@
     "AH-64D: IQT-3",
     "A-10C II: CAS-1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 3
   },
   {
    "id": "1576923161260457985",
@@ -418,7 +445,8 @@
     "A-10C II: CAS 1/ 2",
     "A-10C II: Cas training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1578759677313814680",
@@ -435,7 +463,8 @@
     "A-10C II: Db practice",
     "A-10C II: Cas-cr"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1579465756968620158",
@@ -452,7 +481,8 @@
     "AH-64D: Training",
     "C-130J-30: SA1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1581399427703111741",
@@ -464,7 +494,8 @@
    "tasks": [
     "AH-64D: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 1
   },
   {
    "id": "1580961043675480136",
@@ -480,7 +511,8 @@
     "AH-64D",
     "A-10C II: NCAS"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 3
   },
   {
    "id": "1581043931494223883",
@@ -500,7 +532,8 @@
    "tasks": [
     "AH-64D: Training"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 1
   },
   {
    "id": "1582003652539977779",
@@ -513,7 +546,8 @@
     "A-10C II: WS | CAS1",
     "A-10C II: WS | 2FLUG1"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 5
   },
   {
    "id": "1582845815335035136",
@@ -545,7 +579,8 @@
     "C-130J-30",
     "A-10A"
    ],
-   "kind": "training"
+   "kind": "training",
+   "pilots": 2
   },
   {
    "id": "1584621487619575829",
@@ -559,7 +594,8 @@
     "AH-64D",
     "A-10C II: Ferry"
    ],
-   "kind": "combat"
+   "kind": "combat",
+   "pilots": 4
   },
   {
    "id": "1586891145974124719",
@@ -571,7 +607,8 @@
    "tasks": [
     "AH-64D"
    ],
-   "kind": "combat"
+   "kind": "combat",
+   "pilots": 2
   },
   {
    "id": "1587206777529966784",
@@ -596,7 +633,8 @@
     "AH-64D: Ferry flight",
     "A-10C II: Ferry flight"
    ],
-   "kind": "combat"
+   "kind": "combat",
+   "pilots": 5
   },
   {
    "id": "1586772800922976369",
