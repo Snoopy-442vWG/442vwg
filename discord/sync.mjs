@@ -70,6 +70,22 @@ function seatsFilled(embed) {
   return m ? Number(m[1]) : null;
 }
 
+// Pilots on a DKS post: the larger of seats filled and "N attending" on the Seats line, or an
+// "Attending · N" field. One pilot on one ATO counts as one sortie. Null if the post shows none.
+function pilotCount(embed) {
+  const nums = [];
+  for (const f of embed.fields || []) {
+    const name = plain(f.name), value = plain(f.value);
+    if (label(f.name) === 'seats') {
+      const a = value.match(/(\d+)\s*\/\s*\d+/), b = value.match(/(\d+)\s*attending/i);
+      if (a) nums.push(Number(a[1])); if (b) nums.push(Number(b[1]));
+    }
+    const c = name.match(/^attending\s*[·:-]?\s*(\d+)/i);
+    if (c) nums.push(Number(c[1]));
+  }
+  return nums.length ? Math.max(...nums) : null;
+}
+
 // DKS title labels: [Training], [Operation], [ARCHIVED], [STOOD DOWN]. Returns the labels and the bare name.
 const LABEL = /^\s*\[\s*(training|operation|archived|stood\s*down)\s*\]\s*/i;
 function labels(title) {
@@ -143,6 +159,7 @@ const ato = (await posts(channels, cfg.atoChannel)).flatMap(e => {
     id: e.id, start: start.toISOString(), name: title, ...(text ? { brief: text } : {}),
     units: read.units.length ? read.units : before?.units || [],
     tasks: read.tasks.length ? read.tasks : before?.tasks || [], kind,
+    ...((pilots => pilots == null ? {} : { pilots })(pilotCount(e) ?? before?.pilots ?? null)),
   }];
 });
 

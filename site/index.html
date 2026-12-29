@@ -58,7 +58,7 @@ nav a{flex:none;display:flex;align-items:center;min-height:56px;padding:0 12px;c
 </section>
 <section class="stats" aria-label="The Wing at a glance"><ul>
 <li><b id="st-pilots">–</b><span>Pilots on the roster</span></li>
-<li><b id="st-flown">–</b><span>Missions flown since October 2026</span></li>
+<li><b id="st-flown">–</b><span title="One pilot on one ATO counts as one sortie">Average sorties per month since October 2026</span></li>
 <li><b id="st-next">–</b><span id="st-next-l">Next sortie</span></li>
 <li><b>Thu &amp; Sun</b><span>Official flight nights, 7:00 PM Eastern</span></li>
 </ul></section>
@@ -344,7 +344,7 @@ const nextNight=()=>{const n=new Date();for(let d=-1;d<9;d++){const c=new Date(D
 const when=t=>new Intl.DateTimeFormat(undefined,{weekday:'short',month:'short',day:'numeric'}).format(t)+', '+new Intl.DateTimeFormat(undefined,{hour:'numeric',minute:'2-digit'}).format(t);
 fetch('data/roster.json').then(r=>r.json()).then(d=>{const m=Array.isArray(d)?d:(d.members||[]);$('st-pilots').textContent=new Set(m.map(x=>x.callsign)).size}).catch(()=>{});
 fetch('data/ato.json').then(r=>r.json()).then(d=>{const now=Date.now(),S=(d.missions||[]).filter(x=>x.kind==='training'||x.kind==='combat');
- $('st-flown').textContent=new Set(S.filter(x=>Date.parse(x.start)<now).map(x=>x.id)).size;
+ {const since=Date.UTC(2026,9,1,4),past=S.filter(x=>Date.parse(x.start)<now&&Date.parse(x.start)>=since),tot=past.reduce((n,x)=>n+(+x.pilots||0),0),months=Math.max(1,(now-since)/(30.44*864e5));if(tot)$('st-flown').textContent=Math.round(tot/months)}
  const up=S.filter(x=>Date.parse(x.start)>now).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start))[0],nn=nextNight();
  if(up){$('st-next').textContent=when(new Date(up.start));$('st-next-l').textContent='Next sortie ('+(up.kind==='combat'?'combat':'training')+')'}
  else if(nn){$('st-next').textContent=when(nn);$('st-next-l').textContent='Next sortie (official flight night)'}}).catch(()=>{});
