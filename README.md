@@ -134,6 +134,12 @@ Works the same way as Media, from the `site/noseart` folder. Name files like `20
 - `patches/blanks/39vRQS-blank.png` and `39vRQS-command-blank.png` are the 39th vRQS blanks (Discord role `39th Command`), saved for when it replaces the 757th vAS. It isn't used yet.
 - Name font: Oswald Bold (SIL Open Font License, see `patches/fonts/OFL-Oswald.txt`).
 
+## Membership FAQ
+
+The FAQ opens in a pop-up window from the **Membership FAQ** button in the banner and the **Read the FAQ** button in Fly with us. A link to `https://www.442virtualwing.com/#faq` opens the site with the FAQ showing, which is handy for Discord.
+
+To change a question, edit `site/index.html`: each question is a `<details>` block inside `<dialog id="faqdlg">`, with the question in `<summary>` and the answer in the `<p>` after it. Keep server logins, passwords, internal channel names and document links out of it, because the site is public.
+
 ## If it fails
 
 The site keeps its last good version, and the reason is in the **Actions** log.
