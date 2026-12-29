@@ -113,7 +113,7 @@ You choose every photo by hand. Nothing is pulled from Discord.
 
 JPG, PNG and WebP work, up to 25 MB each. The site makes smaller copies automatically. To remove a photo, open it in `site/media`, choose the trash icon and commit. Anything in this public repository stays in its history, so only upload photos the member agreed to share.
 
-## Nose Art
+## Custom Art (folder site/noseart)
 
 Works the same way as Media, from the `site/noseart` folder. Name files like `2026-12-20 Hog Wild - Snoopy.png`: the date sorts the gallery (newest first), the words become the title and the part after ` - ` is the member's callsign. PNGs with a transparent background stay transparent, and the whole artwork is shown without cropping. Until the first file is added, the section says nose art is coming soon.
 
