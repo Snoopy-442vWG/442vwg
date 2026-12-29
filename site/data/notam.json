@@ -1,1 +1,25 @@
-{"sample": true, "items": []}
+{
+ "sample": false,
+ "items": [
+  {
+   "name": "DCS World",
+   "version": "2.9.34.31370",
+   "for": "All members"
+  },
+  {
+   "name": "SRS",
+   "version": "2.5.0.1",
+   "for": "All members"
+  },
+  {
+   "name": "JAFDTC (442 vWG)",
+   "version": "1.6.0",
+   "for": "All members"
+  },
+  {
+   "name": "DART",
+   "version": "1.1.1",
+   "for": "76 vFS"
+  }
+ ]
+}
