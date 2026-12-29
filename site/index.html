@@ -428,10 +428,10 @@ const e=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"
 const want=['DCS World','SRS','JAFDTC (442 vWG)','DART'];
 const row=(a,b,c)=>'<tr><td>'+e(a)+'</td><td class="v">'+b+'</td><td>'+e(c)+'</td></tr>';
 const head=t=>'<table><thead><tr><th scope="col">'+t+'</th><th scope="col">Version</th><th scope="col">For</th></tr></thead><tbody>';
-let h='<h4 class="vh">DCS World and tools</h4>'+head('Item')+want.map(w=>N.find(x=>x.name===w)).filter(Boolean).map(x=>row(x.name,e(x.version),x.for)).join('')
-+'<tr><td>Digital Kneeboard Simulator (DKS)</td><td class="vl"><a href="https://www.digitalkneeboardsimulator.com/" target="_blank" rel="noopener" aria-label="Open the Digital Kneeboard Simulator website (opens in a new tab)">Open DKS ↗</a></td><td>All members</td></tr></tbody></table>';
-const ord=p=>p.for==='All members'?'0':'1'+p.for.toLowerCase();
-const req=R.map(r=>({label:r.label==='DCS'?'DCS Root':r.label+' folder',packages:r.packages.filter(p=>!/\boptional\b/i.test(p.for)).sort((a,b)=>ord(a).localeCompare(ord(b))||a.name.localeCompare(b.name,undefined,{sensitivity:'base'}))})).filter(r=>r.packages.length);
+const ord=p=>p.for==='All members'?'0':'1'+p.for.toLowerCase(),byWho=(a,b)=>ord(a).localeCompare(ord(b))||a.name.localeCompare(b.name,undefined,{sensitivity:'base'});
+const tools=[...want.map(w=>N.find(x=>x.name===w)).filter(Boolean).map(x=>({name:x.name,for:x.for,cell:e(x.version)})),{name:'Digital Kneeboard Simulator (DKS)',for:'All members',cell:'<a href="https://www.digitalkneeboardsimulator.com/" target="_blank" rel="noopener" aria-label="Open the Digital Kneeboard Simulator website (opens in a new tab)">Open DKS ↗</a>'}].sort(byWho);
+let h='<h4 class="vh">DCS World and tools</h4>'+head('Item')+tools.map(x=>x.cell.startsWith('<a')?'<tr><td>'+e(x.name)+'</td><td class="vl">'+x.cell+'</td><td>'+e(x.for)+'</td></tr>':row(x.name,x.cell,x.for)).join('')+'</tbody></table>';
+const req=R.map(r=>({label:r.label==='DCS'?'DCS Root':r.label+' folder',packages:r.packages.filter(p=>!/\boptional\b/i.test(p.for)).sort(byWho)})).filter(r=>r.packages.length);
 if(req.length)h+='<h4 class="vh">Required mods</h4>'+head('Mod')+req.map(r=>'<tr class="vgrp"><th colspan="3" scope="rowgroup">'+e(r.label)+'</th></tr>'+r.packages.map(p=>row(p.name,e(p.version),p.for)).join('')).join('')+'</tbody></table>';
 document.getElementById('vtab').innerHTML=h}).catch(()=>{});</script>
 
