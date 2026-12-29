@@ -85,6 +85,14 @@ Pilot names, RSVPs and RSVP notes, attendees, event creators, descriptions, seat
 
 For upcoming ATOs, the text a planner writes under the ATO title (down to "Open in DKS") shows under the squadrons in the Upcoming sorties/events list. Links, mentions, emoji, timestamps and any line mentioning a password are removed. Past and archived ATOs keep no text, because the data file is public and old posts hold planning notes. Anything written there is public, so leave names and internal notes out.
 
+### At a glance and recruiting tags
+
+The strip under the banner counts pilots on the roster and training/combat ATOs flown since October 2026, and shows the next posted sortie (or the next Thursday/Sunday flight night if none is posted). It updates itself from the Discord data.
+
+The green "Recruiting" and grey "Recruiting closed" tags on the Units and Training cards are set by hand in `site/index.html` (`rec open` or `rec closed`).
+
+The link preview picture is `site/img/share.jpg` (1200 by 630). It uses the address https://www.442virtualwing.com, so it only shows once HTTPS is on.
+
 ### Flight-night placeholders
 
 The calendar view shows "442 vWG Thursday Flight Night" and "442 vWG Sunday Flight Night" at 7:00 PM Eastern on every upcoming Thursday and Sunday, outlined with a dashed line. A placeholder disappears as soon as an ATO (training or combat sortie) is posted for that night. Placeholders never appear in the Upcoming sorties/events list. To change the nights or the time, edit the `nights` and `at19` lines in `site/index.html`.
