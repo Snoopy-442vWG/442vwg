@@ -87,7 +87,7 @@ For upcoming ATOs, the text a planner writes under the ATO title (down to "Open 
 
 ### At a glance and recruiting tags
 
-The strip under the banner counts pilots on the roster and training/combat ATOs flown since October 2026, and shows the next posted sortie (or the next Thursday/Sunday flight night if none is posted). It updates itself from the Discord data.
+The strip under the banner counts pilots on the roster and the average sorties per month since October 2026 (one pilot on one ATO = one sortie, taken from the larger of "seats filled" and "attending" on each DKS post), and shows the next posted sortie (or the next Thursday/Sunday flight night if none is posted). It updates itself from the Discord data.
 
 The green "Recruiting" and grey "Recruiting closed" tags on the Units and Training cards are set by hand in `site/index.html` (`rec open` or `rec closed`).
 
