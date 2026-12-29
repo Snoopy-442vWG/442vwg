@@ -141,7 +141,7 @@ The FAQ answer "Which versions of DCS World and mods is the Wing currently using
 
 **DCS World and tools** comes from the NOTAMs channel. The bot only reads code blocks that start with `NOTAM` and only looks for DCS World, SRS, JAFDTC and DART (listed under `notams` in `discord/config.json`). The newest NOTAM with a version number after the item's name wins, for example "SRS UPDATED (2.5.0.1)". Upper or lower case, spaces and hyphens don't matter. Lines with "mission" are skipped. The Digital Kneeboard Simulator row is fixed in the page and links to the DKS website.
 
-**Required mods** comes from the Wing's two Open Mod Manager repository files, split into the DCS folder and the Saved Games folder. Optional packages are left out.
+**Required mods** comes from the Wing's two Open Mod Manager repository files, split into DCS Root and the Saved Games folder, each sorted with All members mods first, then by squadron, then by name. Optional packages are left out.
 
 - The repository addresses are the GitHub secrets `OMM_REPO_DCS` and `OMM_REPO_SAVEDGAMES` (the full address of each `.omx` file). They are never written to a file or the run log.
 - Names come from each package's OMM identity. A leading "(ALL)" shows as All members and "(76_vFS)" as 76 vFS; any package with "Optional" in it is left out. Rename a package in OMM to change how it shows.
