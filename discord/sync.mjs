@@ -179,6 +179,7 @@ const calendar = (await posts(channels, cfg.calendarChannel)).flatMap(e => {
 // Past events already on the site stay, even if the post is later deleted or too old to be read.
 // An upcoming event whose post was deleted is dropped, and stood-down ops are removed by message ID.
 const kept = [...prev.values()].filter(e => !seen.has(e.id) && !gone.has(e.id) && Date.parse(e.start) < now && Date.parse(e.start) >= from);
+if (kept.length) console.log(`Kept ${kept.length} past item(s) no longer found in Discord: ${kept.map(e => `${e.name} (${e.start.slice(0, 10)}, id ${e.id})`).join('; ')}`);
 const missions = [...new Map([...kept, ...ato, ...calendar].map(e => [e.id, e])).values()]
   .sort((a, b) => a.start.localeCompare(b.start));
 
