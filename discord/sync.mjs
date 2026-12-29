@@ -272,7 +272,9 @@ if (cfg.notams?.items?.length) {
     try {
       const r = await fetch(url.trim(), { headers: { 'User-Agent': '442vWG-website' } });
       if (!r.ok) throw new Error(`answered ${r.status}`);
-      const { packages, shape } = readOmm(await r.text());
+      const xml = await r.text();
+      const { packages, shape } = readOmm(xml);
+      if (!packages.length) console.log(`OMM ${label} sample: ${[...xml.matchAll(/<mod\b[^>]*>/g)].slice(0, 3).map(m => { const id = m[0].match(/ident="([^"]*)"/)?.[1]; const f = m[0].match(/file="([^"]*)"/)?.[1] || ''; return `ident=${id} file-ending=${f.slice(-8).replace(/.*\//, '')}`; }).join(' ; ')}`);
       console.log(`OMM ${label}: ${packages.length} packages. File layout: ${shape.slice(0, 600)}`);
       if (!packages.length) throw new Error('no packages could be read');
       done.push({ label, packages });
