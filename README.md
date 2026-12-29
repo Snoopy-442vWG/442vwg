@@ -2,9 +2,9 @@
 
 `site/` is the website. `discord/` reads the wing's Discord server. `.github/workflows/website.yml` runs that about every 30 minutes and puts the site online.
 
-## Setup status (28 December 2026)
+## Setup status (29 December 2026)
 
-Website address: https://442virtualwing.com (the old https://snoopy-442vwg.github.io/442vwg/ forwards to it once the domain is active).
+Website address: https://www.442virtualwing.com (https://442virtualwing.com and the old https://snoopy-442vwg.github.io/442vwg/ both forward to it).
 
 **Done**
 
@@ -12,12 +12,13 @@ Website address: https://442virtualwing.com (the old https://snoopy-442vwg.githu
 - [x] Discord bot created and invited with View Channels and Read Message History only. Server Members and Message Content intents on.
 - [x] Bot can read #ato and #calendar. Secrets `DISCORD_BOT_TOKEN` and `DISCORD_GUILD_ID` added.
 - [x] Role names fixed. The site is live with real missions and roster, updating every 30 minutes.
-- [x] Domain `442virtualwing.com` bought at Namecheap, five DNS records added (see "Own web address" below) and set as the custom domain in Settings, Pages.
+- [x] Domain `442virtualwing.com` bought at Namecheap, five DNS records added (see "Own web address" below) and set as the custom domain `www.442virtualwing.com` in Settings, Pages.
+- [x] DNS check passed and **Enforce HTTPS** is on.
 
 **Next steps**
 
-1. In Settings, Pages, choose **Check again** until the DNS check is green, then tick **Enforce HTTPS** once it allows it.
-2. Confirm the contact email Namecheap sent, or the domain can be suspended.
+1. Confirm the contact email Namecheap sent, if you haven't, or the domain can be suspended.
+2. Update the bot's description in the Discord Developer Portal to use the new address.
 3. Check the site for anything private, including past months in the calendar, then announce it.
 
 ## Own web address
@@ -91,7 +92,7 @@ The strip under the banner counts pilots on the roster and the average sorties p
 
 The green "Recruiting" and grey "Recruiting closed" tags on the Units and Training cards are set by hand in `site/index.html` (`rec open` or `rec closed`).
 
-The link preview picture is `site/img/share.jpg` (1200 by 630). It uses the address https://www.442virtualwing.com, so it only shows once HTTPS is on.
+The link preview picture is `site/img/share.jpg` (1200 by 630). It uses the address https://www.442virtualwing.com. Discord and other apps keep old previews for a while, so a new picture can take a day or so to show there.
 
 ### Flight-night placeholders
 
