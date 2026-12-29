@@ -301,13 +301,14 @@
   ],
   "notams": {
     "channel": "notams",
-    "note": "Version numbers are read from posts in this channel that start with NOTAM. Each item lists the names a NOTAM might use for it; the newest NOTAM with a version number after one of those names wins.",
+    "note": "Version numbers are read from code blocks in this channel that start with NOTAM. Each item lists the names a NOTAM might use for it (spaces and hyphens don't matter, nor does upper or lower case); the newest NOTAM with a version number after one of those names wins. Mods that aren't listed still show if a NOTAM says '<name> has been updated to <version>'. Lines with an 'ignore' word are skipped.",
     "items": [
       {
         "name": "DCS World",
         "match": [
           "DCS World",
-          "Dedicated servers"
+          "Dedicated servers",
+          "DCS"
         ]
       },
       {
@@ -440,6 +441,10 @@
           "Open Mod Manager"
         ]
       }
+    ],
+    "ignore": [
+      "mission",
+      "missions"
     ]
   }
 }

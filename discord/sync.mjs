@@ -235,8 +235,8 @@ const members = people.filter(p => !p.user.bot).flatMap(p => {
 if (!members.length) throw new Error('No roster members were found, so nothing was changed. Check role names and server nicknames.');
 
 const save = (f, d) => writeFile(`${out}/${f}`, JSON.stringify(d, null, 1) + '\n');
-// NOTAMs: current versions of DCS World, SRS and the required mods. Only item names, version numbers,
-// dates and the audience are saved; links and the rest of each post stay in Discord.
+// NOTAMs: current versions of DCS World, SRS and the required mods. Only item names, version numbers
+// and the audience are saved; links and the rest of each post stay in Discord.
 // A problem here is reported but never stops the ATO and roster update.
 if (cfg.notams?.items?.length) {
   try {
@@ -252,10 +252,12 @@ if (cfg.notams?.items?.length) {
       before = `&before=${page.at(-1).id}`;
     }
     if (msgs.length && msgs.every(m => !m.content)) throw new Error('posts arrived empty (Message Content Intent)');
-    const items = readNotams(msgs, cfg.notams.items);
+    const items = readNotams(msgs, cfg.notams.items, { ignore: cfg.notams.ignore });
     if (!items.length) throw new Error(`no version numbers found in ${msgs.length} posts`);
-    await writeFile(`${out}/notam.json`, JSON.stringify({ sample: false, items }, null, 1) + '\n');
+    await writeFile(`${out}/notam.json`, JSON.stringify({ sample: false, items: items.map(({ new: _, ...i }) => i) }, null, 1) + '\n');
     console.log(`NOTAM versions saved: ${items.map(i => `${i.name} ${i.version}`).join(', ')}.`);
+    const added = items.filter(i => i.new);
+    if (added.length) console.log(`::notice::Not on the NOTAM list in discord/config.json, shown as written: ${added.map(i => `${i.name} ${i.version}`).join(', ')}. Add them to the list to control their names.`);
   } catch (e) {
     console.log(`::warning::NOTAM versions were not updated: ${e.message}. The site keeps the last ones.`);
   }
