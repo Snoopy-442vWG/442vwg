@@ -1,6 +1,7 @@
-// Reads Discord once, writes site/data/ato.json and site/data/roster.json, then exits.
+// Reads Discord once, writes site/data/ato.json, roster.json and notam.json, then exits.
 // It only sends GET requests. It never posts to or changes the server.
 import { readFile, writeFile } from 'node:fs/promises';
+import { readNotams } from './notam.mjs';
 
 const { DISCORD_BOT_TOKEN: token, DISCORD_GUILD_ID: guild } = process.env;
 const api = process.env.DISCORD_API || 'https://discord.com/api/v10';
@@ -234,6 +235,31 @@ const members = people.filter(p => !p.user.bot).flatMap(p => {
 if (!members.length) throw new Error('No roster members were found, so nothing was changed. Check role names and server nicknames.');
 
 const save = (f, d) => writeFile(`${out}/${f}`, JSON.stringify(d, null, 1) + '\n');
+// NOTAMs: current versions of DCS World, SRS and the required mods. Only item names, version numbers,
+// dates and the audience are saved; links and the rest of each post stay in Discord.
+// A problem here is reported but never stops the ATO and roster update.
+if (cfg.notams?.items?.length) {
+  try {
+    const want = simple(cfg.notams.channel || 'notams');
+    const text = channels.filter(c => c.type === 0 || c.type === 5);
+    const hit = text.filter(c => simple(c.name) === want).length ? text.filter(c => simple(c.name) === want) : text.filter(c => simple(c.name).startsWith(want.replace(/s$/, '')));
+    if (hit.length !== 1) throw new Error(`the bot can see ${hit.length} channels named like "${cfg.notams.channel}"`);
+    const msgs = [];
+    for (let before = ''; msgs.length < 500;) {
+      const page = await get(`/channels/${hit[0].id}/messages?limit=100${before}`, 4, true);
+      msgs.push(...page);
+      if (page.length < 100) break;
+      before = `&before=${page.at(-1).id}`;
+    }
+    if (msgs.length && msgs.every(m => !m.content)) throw new Error('posts arrived empty (Message Content Intent)');
+    const items = readNotams(msgs, cfg.notams.items);
+    if (!items.length) throw new Error(`no version numbers found in ${msgs.length} posts`);
+    await writeFile(`${out}/notam.json`, JSON.stringify({ sample: false, items }, null, 1) + '\n');
+    console.log(`NOTAM versions saved: ${items.map(i => `${i.name} ${i.version}`).join(', ')}.`);
+  } catch (e) {
+    console.log(`::warning::NOTAM versions were not updated: ${e.message}. The site keeps the last ones.`);
+  }
+}
 await save('ato.json', { sample: false, missions });
 await save('roster.json', { sample: false, members });
 console.log(`${missions.length} missions and ${members.length} roster entries saved. ${skipped} members skipped because they have no usable server nickname.`);

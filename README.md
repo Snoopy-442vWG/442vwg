@@ -135,6 +135,14 @@ Works the same way as Media, from the `site/noseart` folder. Name files like `20
 - `patches/blanks/39vRQS-blank.png` and `39vRQS-command-blank.png` are the 39th vRQS blanks (Discord role `39th Command`), saved for when it replaces the 757th vAS. It isn't used yet.
 - Name font: Oswald Bold (SIL Open Font License, see `patches/fonts/OFL-Oswald.txt`).
 
+## NOTAM versions
+
+On every run the bot also reads the NOTAMs channel and fills the FAQ answer "Which versions should I be running?" with the latest version of DCS World, SRS and each required mod. It only reads posts whose code block starts with `NOTAM`, and only keeps the item name, version number, date and audience ("NOTAM FOR ALL 76 vFS MEMBERS" shows as 76 vFS). Links and the rest of the post stay in Discord.
+
+- The items and the names a NOTAM might use for each are listed under `notams` in `discord/config.json`. Add a line there for a new mod.
+- The version number has to come after the item's name in the same sentence, for example "SRS UPDATED (2.5.0.1)" or "GBU-39 mod has upgraded to 1.1.2."
+- If the bot can't read the channel, the run still updates the ATOs and roster and shows a warning; the site keeps the last versions.
+
 ## Membership FAQ
 
 The FAQ opens in a pop-up window from the **FAQ** buttons in the banner and in Fly with us. A link to `https://www.442virtualwing.com/#faq` opens the site with the FAQ showing, which is handy for Discord.
