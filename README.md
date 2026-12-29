@@ -137,7 +137,9 @@ Works the same way as Media, from the `site/noseart` folder. Name files like `20
 
 ## Membership FAQ
 
-The FAQ opens in a pop-up window from the **Membership FAQ** button in the banner and the **Read the FAQ** button in Fly with us. A link to `https://www.442virtualwing.com/#faq` opens the site with the FAQ showing, which is handy for Discord.
+The FAQ opens in a pop-up window from the **FAQ** buttons in the banner and in Fly with us. A link to `https://www.442virtualwing.com/#faq` opens the site with the FAQ showing, which is handy for Discord.
+
+Culture and expectations works the same way: the **Culture** buttons open `<dialog id="cxdlg">`, and `https://www.442virtualwing.com/#culture` opens it directly.
 
 To change a question, edit `site/index.html`: each question is a `<details>` block inside `<dialog id="faqdlg">`, with the question in `<summary>` and the answer in the `<p>` after it. Keep server logins, passwords, internal channel names and document links out of it, because the site is public.
 
