@@ -598,6 +598,32 @@
    "pilots": 2
   },
   {
+   "id": "1587868021354004612",
+   "start": "2026-12-30T16:30:00.000Z",
+   "name": "Operation Taurus Spear Fly-In",
+   "units": [
+    "151st vARB"
+   ],
+   "tasks": [
+    "AH-64D"
+   ],
+   "kind": "combat",
+   "pilots": 1
+  },
+  {
+   "id": "1587965931202674769",
+   "start": "2026-12-31T01:00:00.000Z",
+   "name": "Operation Taurus Spear Fly-In",
+   "units": [
+    "76th vFS"
+   ],
+   "tasks": [
+    "A-10A: Training"
+   ],
+   "kind": "training",
+   "pilots": 0
+  },
+  {
    "id": "1587206777529966784",
    "start": "2026-12-31T01:00:00.000Z",
    "name": "Test Competition Control Tool",
@@ -621,7 +647,7 @@
     "A-10C II: Ferry flight"
    ],
    "kind": "combat",
-   "pilots": 5
+   "pilots": 4
   },
   {
    "id": "1586772800922976369",
