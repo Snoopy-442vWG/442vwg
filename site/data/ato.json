@@ -634,16 +634,12 @@
   {
    "id": "1587199295872827497",
    "start": "2027-01-03T01:00:00.000Z",
-   "name": "442-00227-2000",
+   "name": "442-27002-2000",
    "brief": "Op Taurus Spear Ferry Flights from RAF Akrotiri to Incirlik AB",
    "units": [
-    "757th vAS",
-    "151st vARB",
     "76th vFS"
    ],
    "tasks": [
-    "C-130J-30: Ferry flight",
-    "AH-64D: Ferry flight",
     "A-10C II: Ferry flight"
    ],
    "kind": "combat",
